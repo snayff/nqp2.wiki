@@ -7,6 +7,7 @@ To add a new commander you need to add 3 things:
     2. a set of 16x16 sprites, one for each sprite frame, in the `move` folder.  
 
 # json Explained
+```
 {
     "type": "isla",  # str, used as an identifier. Must be the same as the json file name and the relevant asset folder.  
     "name": "Isla",  # str, used as the display value of the commander in game
@@ -27,6 +28,7 @@ To add a new commander you need to add 3 things:
         "skirmisher"
     ]
 }
+```
 
 # json Example
 ```
