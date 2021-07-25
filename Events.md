@@ -13,7 +13,7 @@ To add a new commander you need to add 3 things:
 {
     "type": "test",
     "description": "this is what will show and will describe what is happening.",
-    "conditions": null,
+    "conditions": [],
     "level_available": 1,
     "tier": 1,
     "resources": [
