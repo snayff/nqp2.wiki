@@ -9,7 +9,7 @@ Result keys:
 3. `morale`
 4. `charisma`
 5. `leadership`
-6. `injury` - required a target.
+6. `injury` - requires a target.
 
 # json Explained
 ```
