@@ -2,7 +2,7 @@
 To add a new event you need to add only 1 thing:
 1. a json with the event's name in the `data/events` folder
 
-## Options
+## Parameters
 Result keys:
 1. `gold`
 2. `rations`
