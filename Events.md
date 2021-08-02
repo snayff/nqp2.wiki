@@ -2,15 +2,6 @@
 To add a new event you need to add only 1 thing:
 1. a json with the event's name in the `data/events` folder
 
-## Parameters
-Result keys:
-1. `gold`
-2. `rations`
-3. `morale`
-4. `charisma`
-5. `leadership`
-6. `injury` - requires a target.
-
 # json Explained
 ```
 {
@@ -34,7 +25,43 @@ Result keys:
 }
 ```
 
-# json Example
+
+## Parameters
+
+### Conditions:
+
+_Syntax is key:value@target_
+
+| Key | Value |  Target | Example |
+| -----| ------ | ---- |------- |
+| `flag` | [any] |  | `flag:camp_party_unlocked` |
+
+
+### Resources:
+
+_Syntax is key:value_
+
+| Key | Value |  Target | Example | Additional Notes |
+| -----| ------ | ---- |------- | ------ |
+| `existing_unit` | [str] |  | `existing_unit:resource_1` | Any str can be given and then used in the rest of the event as an id. |
+
+
+### Results:
+
+_Syntax is key:value@target_
+
+| Key | Value |  Target | Example | Additional Notes |
+| -----| ------ | ---- |------- | ------ |
+| `gold` | [int] |  | `gold:10` | |
+| `rations` | [int] |  | `rations:10` | |
+| `morale` | [int] |  | `morale:10` | |
+| `charisma` | [int] |  | `charisma:10` | |
+| `leadership` | [int] |  | `leadership:10` | |
+| `injury` | [int] |  [resource_id] | `injury:1@resource_1` | |
+| `unlock_event` | [event_type] |  | `unlock_event:camp_party` | This adds the given event to the list of prioritised events and adds a flag `[event_type]_unlocked`. |
+
+
+## json Example
 ```
 {
     "type": "test",
