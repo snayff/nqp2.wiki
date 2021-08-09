@@ -2,7 +2,7 @@
 Many of the values used throughout NQP2 are held in external data files. Those that relate to how the game functions are held in `config.json`. 
 
 # Config Explained
-```json
+```
 {
     "unit_tier_occur_rates": {
         "1": 100, # the weight ascribed to a tier 1 unit when generating
