@@ -40,11 +40,13 @@ _Syntax is key:value@target_
 ### Resources:
 
 _Syntax is key:value_
+**Note: Value is used to specify an ID for the resource. Any `str` (except "@" and ":") can be given and then used in the rest of the event as an ID.**
 
-| Key | Value |  Target | Example | Additional Notes |
+| Key | Value |  Qualifier | Example | Additional Notes |
 | -----| ------ | ---- |------- | ------ |
-| `existing_unit` | [str] |  | `existing_unit:resource_1` | Any str can be given and then used in the rest of the event as an id. |
-| `new_unit` | [str] |  | `new_unit:resource2` | Any str can be given and then used in the rest of the event as an id. |
+| `existing_unit` | [str] |  | `existing_unit:resource_1` | Creates a resource for a random, existing unit. |
+| `new_specific_unit` | [str] | [unit_type] | `new_specific_unit:pikeman` | Creates a resource for a new unit of the specified unit type. |
+| `new_random_unit` | [str] | Optional[tier] | `new_random_unit:1` | Creates a resource for a new random unit from the player's allies, within the given tier. If no tier is specified then all tiers are used. |
 
 
 ### Results:
