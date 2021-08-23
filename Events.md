@@ -44,6 +44,7 @@ _Syntax is key:value_
 | Key | Value |  Target | Example | Additional Notes |
 | -----| ------ | ---- |------- | ------ |
 | `existing_unit` | [str] |  | `existing_unit:resource_1` | Any str can be given and then used in the rest of the event as an id. |
+| `new_unit` | [str] |  | `new_unit:resource2` | Any str can be given and then used in the rest of the event as an id. |
 
 
 ### Results:
@@ -59,7 +60,7 @@ _Syntax is key:value@target_
 | `leadership` | [int] |  | `leadership:10` | |
 | `injury` | [int] |  [resource_id] | `injury:1@resource_1` | |
 | `unlock_event` | [event_type] |  | `unlock_event:camp_party` | This adds the given event to the list of prioritised events and adds a flag `[event_type]_unlocked`. |
-| `random_unit` | [resource_id|  | `random_unit:resource_1` | Resource specified must be a new unit. |
+| `random_unit` | [resource_id] |  | `random_unit:resource_1` | Resource specified must be a new unit. |
 | `specific_unit` | [unit_type] |  | `specific_unit:pikeman` | |
 
 
