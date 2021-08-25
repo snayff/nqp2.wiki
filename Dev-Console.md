@@ -2,6 +2,7 @@
 To open or close the developer console use the back tick `.
 
 # Commands
-| Syntax | Example |
-| ----------- | ----------- |
-| event [event_type] | event camp_party|
+| Syntax | Example | Additional Notes |
+| ----------- | ----------- | ------------ |
+| event [event_type] | `event camp_party`| |
+| god_mode [on / off] | `god_mode on` | |
