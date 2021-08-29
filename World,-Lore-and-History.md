@@ -26,6 +26,7 @@ Plunder the riches of the world and obtain the God-Queen's hoard.
 Knights, banditry.
 ### Details
 
+
 ## Cabalists
 ### Ambition
 Install a puppet ruler so that they can rule from behind the curtain.
@@ -33,14 +34,40 @@ Install a puppet ruler so that they can rule from behind the curtain.
 Magic, politicking, scheming.
 ### Details
 
+
 ## Northern Wastes
 ### Ambition
 Leave the dearth of the mountainous, desert strewn-north far behind and establish a home in Esteria.
 ### Theme
+Poor, downtrodden, barren. 
 ### Details
+
+## Aberrations of Nature
+### Ambition
+Gain acceptance as sentient beings.
+### Theme
+Elemental, magical.
+### Details
+Self-identified as the Naturists, they are widely known as the Aberrations of Nature. 
+
+
+## Hammerites
+### Ambition
+Bring the world into the modern age, powered by the will of the Hammer. 
+### Theme
+Mech, inventions, futurists. 
+### Details
+
+
+## Southern Sprawl
+### Ambition
+Expand the demesne of Z'tar, lady of the Southern Sprawl.
+### Theme
+Animals, arrogance, domination.
+### Details
+
 
 ## [NAME]
 ### Ambition
 ### Theme
 ### Details
-
