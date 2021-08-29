@@ -60,7 +60,7 @@ Mech, inventions, futurists.
 
 **Details**
 
-**Units **
+**Units**
 
 ![](https://i.imgur.com/4vSaASA.gif)
 
@@ -121,7 +121,7 @@ Necromancy, traditional.
 
 The oldest of the old guard, devoted to the God-Queen, the Royalists desire for nothing more than to return to the splendour of the God-Queen's rule. Fearing the uncertainty of the future, and the folly of prophecy, they revel in the glories of the past; any deviation from the tenets of old will only bring devastation on us all. 
 
-**Units **
+**Units**
 
 ![](https://i.imgur.com/GjpVncA.gif)
 
