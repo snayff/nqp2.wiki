@@ -3,71 +3,109 @@ The truth about the God-Queen is out; dead for decades, the Ecclesiastical Court
 
 # Factions
 ## Royalists
-### Ambition
-Resurrect God Queen and restore her to the throne. 
-### Theme
+**Ambition**
+
+Resurrect the God-Queen and restore her to the throne. 
+
+**Theme**
+
 Necromancy, traditional.
-### Details
+
+**Details**
+
 The oldest of the old guard, devoted to the God-Queen, the Royalists desire for nothing more than to return to the splendour of the God-Queen's rule. Fearing the uncertainty of the future, and the folly of prophecy, they revel in the glories of the past; any deviation from the tenets of old will only bring devastation on us all. 
 
 
 ## Members of the Court
-### Ambition
+**Ambition**
+
 Restore the Ecclesiastical Court to power.
-### Theme
+
+**Theme**
+
 Human, medieval, bureaucracy. 
-### Details
+
+**Details**
 
 
 ## Chivalric Order
-### Ambition
+**Ambition**
+
 Plunder the riches of the world and obtain the God-Queen's hoard.
-### Theme
+
+**Theme**
+
 Knights, banditry.
-### Details
+
+**Details**
 
 
 ## Cabalists
-### Ambition
+**Ambition**
+
 Install a puppet ruler so that they can rule from behind the curtain.
-### Theme
+
+**Theme**
+
 Magic, politicking, scheming.
-### Details
+
+**Details**
 
 
 ## Northern Wastes
-### Ambition
+**Ambition**
+
 Leave the dearth of the mountainous, desert strewn-north far behind and establish a home in Esteria.
-### Theme
+
+**Theme**
+
 Poor, downtrodden, barren. 
-### Details
+
+**Details**
+
 
 ## Aberrations of Nature
-### Ambition
+**Ambition**
+
 Gain acceptance as sentient beings.
-### Theme
+
+**Theme**
+
 Elemental, magical.
-### Details
+
+**Details**
+
 Self-identified as the Naturists, they are widely known as the Aberrations of Nature. 
 
 
 ## Hammerites
-### Ambition
+**Ambition**
+
 Bring the world into the modern age, powered by the will of the Hammer. 
-### Theme
+
+**Theme**
+
 Mech, inventions, futurists. 
-### Details
+
+**Details**
 
 
 ## Southern Sprawl
-### Ambition
+**Ambition**
+
 Expand the demesne of Z'tar, lady of the Southern Sprawl.
-### Theme
+
+**Theme**
+
 Animals, arrogance, domination.
-### Details
+
+**Details**
 
 
 ## [NAME]
-### Ambition
-### Theme
-### Details
+**Ambition**
+
+**Theme**
+
+**Details**
+
