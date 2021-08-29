@@ -1,0 +1,46 @@
+# Background
+The truth about the God-Queen is out; dead for decades, the Ecclesiastical Court has been falsely ruling in her name! As this revelation raced across the land, so too did discord and revolt. Now is the time of revolution, with factions splintered, interests diverged and ambitions raised the world as we knot it has been ripped asunder and climactic change looms large. Esteria lies in disarray, ready to be shaped by those with the strength and vision to do so. 
+
+# Factions
+## Royalists
+### Ambition
+Resurrect God Queen and restore her to the throne. 
+### Theme
+Necromancy, traditional.
+### Details
+The oldest of the old guard, devoted to the God-Queen, the Royalists desire for nothing more than to return to the splendour of the God-Queen's rule. Fearing the uncertainty of the future, and the folly of prophecy, they revel in the glories of the past; any deviation from the tenets of old will only bring devastation on us all. 
+
+
+## Members of the Court
+### Ambition
+Restore the Ecclesiastical Court to power.
+### Theme
+Human, medieval, bureaucracy. 
+### Details
+
+
+## Chivalric Order
+### Ambition
+Plunder the riches of the world and obtain the God-Queen's hoard.
+### Theme
+Knights, banditry.
+### Details
+
+## Cabalists
+### Ambition
+Install a puppet ruler so that they can rule from behind the curtain.
+### Theme
+Magic, politicking, scheming.
+### Details
+
+## Northern Wastes
+### Ambition
+Leave the dearth of the mountainous, desert strewn-north far behind and establish a home in Esteria.
+### Theme
+### Details
+
+## [NAME]
+### Ambition
+### Theme
+### Details
+
