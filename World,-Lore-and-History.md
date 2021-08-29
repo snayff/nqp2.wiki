@@ -52,10 +52,10 @@ Magic, politicking, scheming.
 **Details**
 
 
-## Northern Wastes
+## Wasters
 **Ambition**
 
-Leave the dearth of the mountainous, desert strewn-north far behind and establish a home in Esteria.
+Leave the dearth of the mountainous, desert-strewn Northern Wastes far behind and establish a home in Esteria.
 
 **Theme**
 
