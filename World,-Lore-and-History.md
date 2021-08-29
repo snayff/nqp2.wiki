@@ -15,6 +15,10 @@ Elemental, magical.
 
 Self-identified as the Naturists, they are widely known as the Aberrations of Nature. 
 
+**Units**
+
+![](https://i.imgur.com/p4sX2A1.gif)
+
 ## Cabalists
 **Ambition**
 
@@ -25,6 +29,10 @@ Install a puppet ruler so that they can rule from behind the curtain.
 Magic, politicking, scheming.
 
 **Details**
+
+**Units**
+
+![](https://i.imgur.com/2uMdICq.gif)
 
 ## Chivalric Order
 **Ambition**
@@ -37,6 +45,10 @@ Knights, banditry.
 
 **Details**
 
+**Units**
+
+![](https://i.imgur.com/gVgevbS.gif)
+
 ## Hammerites
 **Ambition**
 
@@ -48,6 +60,10 @@ Mech, inventions, futurists.
 
 **Details**
 
+**Units **
+
+![](https://i.imgur.com/4vSaASA.gif)
+
 ## Imperial Forces
 **Ambition**
 The Emperor demands peace; bring it to Esteria, by force if necessary. 
@@ -56,6 +72,10 @@ The Emperor demands peace; bring it to Esteria, by force if necessary.
 Order, proud, imperial.
 
 **Details**
+
+**Units**
+
+![](https://i.imgur.com/7D0qgEI.gif)
 
 ## Members of the Court
 **Ambition**
@@ -68,6 +88,9 @@ Human, medieval, bureaucracy.
 
 **Details**
 
+**Units**
+
+![](https://i.imgur.com/ObXV0uy.gif)
 
 ## Minions of Z'tar
 **Ambition**
@@ -80,6 +103,10 @@ Animals, arrogance, domination.
 
 **Details**
 
+
+**Units**
+
+![](https://i.imgur.com/IcMIcNn.gif)
 
 ## Royalists
 **Ambition**
@@ -94,6 +121,11 @@ Necromancy, traditional.
 
 The oldest of the old guard, devoted to the God-Queen, the Royalists desire for nothing more than to return to the splendour of the God-Queen's rule. Fearing the uncertainty of the future, and the folly of prophecy, they revel in the glories of the past; any deviation from the tenets of old will only bring devastation on us all. 
 
+**Units **
+
+![](https://i.imgur.com/GjpVncA.gif)
+
+
 
 ## The Swarm
 **Ambition**
@@ -104,8 +136,9 @@ Small size, fragile ego, rage.
 
 **Details**
 
+**Units**
 
-
+![](https://i.imgur.com/gWWFfx8.gif)
 
 ## Wasters
 **Ambition**
@@ -118,3 +151,6 @@ Poor, downtrodden, barren.
 
 **Details**
 
+**Units**
+
+![](https://i.imgur.com/bvMBfQO.gif)
