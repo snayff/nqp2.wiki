@@ -1,7 +1,7 @@
 # Background
 The truth about the God-Queen is out; dead for decades, the Ecclesiastical Court has been falsely ruling in her name!
 
-Early whispers of the God-Queens passing were promptly quelled by an aggressive public relations campaign by the Ecclesiastical Court. The God-Queen had passed on to the Upper Realm, this much is true, tragically succumb to a broken heart after the recent loss of her betrothed, set to be her 32nd husband. But do not fret - they exclaimed - for she had named a successor and everything was in order for Esteria to continue in the prosperity of her grand vision! The denizens of the empire were satisfied, for a time.
+Early whispers of the God-Queen's passing were promptly quelled by an aggressive public relations campaign by the Ecclesiastical Court. The God-Queen had passed on to the Upper Realm, this much is true, tragically succumb to a broken heart after the recent loss of her betrothed, set to be her 32nd husband. But do not fret - they exclaimed - for she had named a successor and everything was in order for Esteria to continue in the prosperity of her grand vision! The denizens of the empire were satisfied, for a time.
 
 All went awry, however, when the Court's physician mysteriously vanished shortly after revealing the God-Queen's true cause of death decades prior; syphilis. Nothing was in place. No successor was named. The Ecclesiastical Court had deceived the entire land, pushing tax rises as their coffers and waistbands expanded. As this revelation raced across the land, so too did discord and revolt. Now is the time for revolution, with factions splintered, interests diverged, and ambitions raised the world as we know it has been ripped asunder and climactic change looms large. 
 
