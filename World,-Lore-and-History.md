@@ -17,7 +17,7 @@ Self-identified as the Naturists, they are widely known as the Aberrations of Na
 
 **Units**
 
-![](https://i.imgur.com/p4sX2A1.gif)
+![](https://i.imgur.com/676jMHH.gif)
 
 ## Cabalists
 **Ambition**
@@ -33,7 +33,7 @@ For years the Cabalists have attempted to infiltrate the Court, to twist it into
 
 **Units**
 
-![](https://i.imgur.com/2uMdICq.gif)
+![](https://i.imgur.com/4gIdd9G.gif)
 
 ## Chivalric Order
 **Ambition**
@@ -49,7 +49,7 @@ As the throne crumbles it is only right that the mighty should exert themselves 
 
 **Units**
 
-![](https://i.imgur.com/gVgevbS.gif)
+![](https://i.imgur.com/2w0FwO4.gif)
 
 ## Hammerites
 **Ambition**
@@ -66,7 +66,7 @@ The Hammer brings enlightenment through their gifts of knowledge and the devout 
 
 **Units**
 
-![](https://i.imgur.com/4vSaASA.gif)
+![](https://i.imgur.com/wOU4rXL.gif)
 
 ## Imperial Forces
 **Ambition**
@@ -81,7 +81,7 @@ The Empire of Ilan has long been at peace with Esteria, now that means nothing t
 
 **Units**
 
-![](https://i.imgur.com/7D0qgEI.gif)
+![](https://i.imgur.com/LEud0GQ.gif)
 
 ## Members of the Court
 **Ambition**
@@ -98,7 +98,7 @@ As the true rulers of Esteria for the past generations, who better to maintain t
 
 **Units**
 
-![](https://i.imgur.com/ObXV0uy.gif)
+![](https://i.imgur.com/XMUslcp.gif)
 
 ## Minions of Z'tar
 **Ambition**
@@ -115,7 +115,7 @@ Now! Now is the time to expand the hand of Z'tar into the heart of Esteria.
 
 **Units**
 
-![](https://i.imgur.com/IcMIcNn.gif)
+![](https://i.imgur.com/26ZVpIu.gif)
 
 ## Royalists
 **Ambition**
@@ -132,7 +132,7 @@ The oldest of the old guard, devoted to the God-Queen, the Royalists desire for 
 
 **Units**
 
-![](https://i.imgur.com/GjpVncA.gif)
+![](https://i.imgur.com/aLlK4Wn.gif)
 
 
 
@@ -149,7 +149,7 @@ The down-trodden, the ridiculed, the cast off. No more! Brothers and sisters are
 
 **Units**
 
-![](https://i.imgur.com/gWWFfx8.gif)
+![](https://i.imgur.com/Aw1Qbyp.gif)
 
 ## Wasters
 **Ambition**
@@ -166,4 +166,4 @@ Perhaps we might take this confusion to find some small tract of land on which t
 
 **Units**
 
-![](https://i.imgur.com/bvMBfQO.gif)
+![](https://i.imgur.com/bKJ0y3z.gif)
