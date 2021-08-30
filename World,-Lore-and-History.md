@@ -35,6 +35,7 @@ Install a puppet ruler so that they can rule from behind the curtain.
 Magic, politicking, scheming.
 
 **Details**
+
 For years the Cabalists have attempted to infiltrate the Court, to twist it into a shape of their desire. Now is their chance, with the world ablaze with chaos, to ensure that the new ruler of Esteria is one of simple mind and weak soul; though only when the Cabalists are speaking, of course. 
 
 **Units**
@@ -51,6 +52,7 @@ Plunder the riches of the world and obtain the God-Queen's hoard.
 Knights, banditry.
 
 **Details**
+
 As the throne crumbles it is only right that the mighty should exert themselves over the weak. The Chivalric Order, as they insist on being called, revel in the irony of that name as they plunder Esteria, stripping what riches they find from those unable to stop them. They do, however, pride themselves on treating women well and with highest courtesy, provided they don't stand in their way.
 
 **Units**
