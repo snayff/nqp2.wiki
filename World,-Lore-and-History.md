@@ -53,7 +53,7 @@ Knights, banditry.
 
 **Details**
 
-As the throne crumbles it is only right that the mighty should exert themselves over the weak. The Chivalric Order, as they insist on being called, revel in the irony of that name as they plunder Esteria, stripping what riches they find from those unable to stop them. They do, however, pride themselves on treating women well and with highest courtesy, provided they don't stand in their way.
+As the throne crumbles it is only right that the mighty should exert themselves over the weak. The Chivalric Order, as they insist on being called, revel in the irony of that name as they plunder Esteria, stripping what riches they find from those unable to stop them. They do, however, pride themselves on their treatment of the fairer sex; provided they don't stand in their way.
 
 **Units**
 
@@ -70,7 +70,7 @@ Mech, inventions, futurists.
 
 **Details**
 
-The Hammer brings enlightenment through their gifts of knowledge and the devout have long aspired to bring the light of their forges to Esteria and the world. With the God-Queen gone, it is time to install a new order of things and The Hammer has some thoughts on what the order might be. The future of this land relies on technology, there is simply no longer a place for naturists and outdated bureaucracy.
+The Hammer brings enlightenment through their gifts of knowledge and the devout have long aspired to bring the light of their forges to Esteria and the world. With the God-Queen gone, it is time to install a new order of things and The Hammer has some thoughts on what the order might be. The future of this land relies on technology, there is simply no longer a place for the old, out-moded ways.
 
 **Units**
 
@@ -85,7 +85,7 @@ Order, proud, imperial.
 
 **Details**
 
-The Empire of Ilan has long been at peace with Esteria, now that means nothing to the Emperor in the wake of Esteria's descent into chaos. Usually, Emperor Evander devotes his time to his fabled Steepled Gardens, basking in their beauty, but this upending of the normal state of affairs will only disrupt his ability to focus on his endeavours and that cannot be abided. It is rumoured that Emperor Evander gave the God-Queen syphilis himself. If true, it is this world's first recorded instance of biological warfare.
+The Empire of Ilan has long been at peace with Esteria, now that means nothing to the Emperor in the wake of Esteria's descent into chaos. Usually, Emperor Evander devotes his time to his fabled Steepled Gardens, basking in their beauty, but this upending of the normal state of affairs will only disrupt his ability to focus on his endeavours and that cannot be abided. It is rumoured that Emperor Evander gave the God-Queen her mortal ailment himself. If true, it is the world's first recorded instance of biological warfare.
 
 **Units**
 
